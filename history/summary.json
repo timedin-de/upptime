@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.92%",
     "uptimeYear": "98.27%",
-    "time": 1744,
+    "time": 1738,
     "timeDay": 767,
-    "timeWeek": 818,
-    "timeMonth": 962,
-    "timeYear": 1591,
+    "timeWeek": 849,
+    "timeMonth": 952,
+    "timeYear": 1589,
     "dailyMinutesDown": {
       "2025-11-30": 10,
       "2025-12-02": 28,
@@ -81,8 +81,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 124,
-    "timeDay": 157,
-    "timeWeek": 129,
+    "timeDay": 143,
+    "timeWeek": 133,
     "timeMonth": 133,
     "timeYear": 126,
     "dailyMinutesDown": {}
@@ -92,16 +92,16 @@
     "url": "mail.timedin.net",
     "icon": "https://static.timedin.net/icons/android-icon-192x192.png",
     "slug": "mail-timedin-net-mx",
-    "status": "down",
-    "uptime": "99.50%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "82.06%",
-    "uptimeMonth": "91.24%",
-    "uptimeYear": "99.27%",
+    "status": "up",
+    "uptime": "99.49%",
+    "uptimeDay": "91.55%",
+    "uptimeWeek": "80.85%",
+    "uptimeMonth": "90.96%",
+    "uptimeYear": "99.25%",
     "time": 124,
-    "timeDay": 157,
-    "timeWeek": 128,
-    "timeMonth": 132,
+    "timeDay": 144,
+    "timeWeek": 132,
+    "timeMonth": 131,
     "timeYear": 126,
     "dailyMinutesDown": {
       "2026-11-16": 159,
@@ -114,7 +114,7 @@
       "2026-11-22": 860,
       "2026-11-23": 488,
       "2026-11-27": 460,
-      "2026-11-29": 0
+      "2026-11-29": 122
     }
   }
 ]
