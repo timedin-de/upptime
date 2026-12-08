@@ -90,11 +90,11 @@
     "icon": "https://static.timedin.net/icons/android-icon-192x192.png",
     "slug": "mail-timedin-net-mx",
     "status": "down",
-    "uptime": "99.44%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "89.87%",
-    "uptimeMonth": "88.63%",
-    "uptimeYear": "99.05%",
+    "uptime": "99.43%",
+    "uptimeDay": "93.50%",
+    "uptimeWeek": "88.94%",
+    "uptimeMonth": "88.41%",
+    "uptimeYear": "99.03%",
     "time": 124,
     "timeDay": 127,
     "timeWeek": 138,
@@ -115,7 +115,7 @@
       "2026-12-03": 714,
       "2026-12-06": 161,
       "2026-12-05": 146,
-      "2026-12-08": 0
+      "2026-12-08": 94
     }
   }
 ]
