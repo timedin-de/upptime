@@ -12,7 +12,7 @@
     "uptimeYear": "98.32%",
     "time": 1688,
     "timeDay": 4724,
-    "timeWeek": 1368,
+    "timeWeek": 1429,
     "timeMonth": 1141,
     "timeYear": 1542,
     "dailyMinutesDown": {
@@ -75,7 +75,7 @@
     "uptimeYear": "100.00%",
     "time": 124,
     "timeDay": 103,
-    "timeWeek": 140,
+    "timeWeek": 134,
     "timeMonth": 133,
     "timeYear": 127,
     "dailyMinutesDown": {}
@@ -85,14 +85,14 @@
     "url": "mail.timedin.net",
     "icon": "https://static.timedin.net/icons/android-icon-192x192.png",
     "slug": "mail-timedin-net-mx",
-    "status": "down",
-    "uptime": "99.22%",
-    "uptimeDay": "43.45%",
-    "uptimeWeek": "70.56%",
-    "uptimeMonth": "82.60%",
-    "uptimeYear": "98.31%",
+    "status": "up",
+    "uptime": "99.18%",
+    "uptimeDay": "24.31%",
+    "uptimeWeek": "70.30%",
+    "uptimeMonth": "81.97%",
+    "uptimeYear": "98.19%",
     "time": 125,
-    "timeDay": 97,
+    "timeDay": 134,
     "timeWeek": 129,
     "timeMonth": 130,
     "timeYear": 126,
@@ -117,7 +117,7 @@
       "2026-12-17": 293,
       "2026-12-18": 517,
       "2026-12-19": 566,
-      "2026-12-20": 249
+      "2026-12-20": 887
     }
   }
 ]
